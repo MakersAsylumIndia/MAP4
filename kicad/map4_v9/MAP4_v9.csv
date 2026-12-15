@@ -1,0 +1,7 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"BT1";"cr2032_02";1;"BATT_HOLDER";;;
+2;"D1";"LED-5MM";1;"Red";;;
+3;"D2";"LED-5MM";1;"Grn";;;
+4;"D3";"LED-5MM_INV";1;"Blu";;;
+5;"J1";"PinHeader_1x03_P2.54mm_Vertical";1;"SW";;;
+6;"R1, R2, R3";"r_0805";3;"10E";;;
