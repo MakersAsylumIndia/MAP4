@@ -4,6 +4,14 @@ consisting of three LED's and a battery
 
 **Maker's Asylum Project #4**
 
+***ASSEMBLY GUIDE***
+
+Step-by-step soldering guide (PDF, 13 pages): resistors, LEDs, battery holder, switch header, brass pin, then power up, plus troubleshooting and multimeter checks.
+
+[![MAP4 Blinky Badge assembly guide](docs/images/assembly_guide_cover.png)](docs/MAP4_Blinky_Badge_assembly_guide.pdf)
+
+**[Download the MAP4 Blinky Badge assembly guide (PDF)](docs/MAP4_Blinky_Badge_assembly_guide.pdf)**
+
 
 ***FEATURES***
 
